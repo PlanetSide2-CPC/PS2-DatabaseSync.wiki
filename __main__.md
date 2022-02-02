@@ -1,0 +1,1 @@
+> `__main__` - Core developer inface for ps2cpcdata.

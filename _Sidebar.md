@@ -1,5 +1,4 @@
 
-***
 # [Home](https://github.com/PlanetSide2-CPC/PS2-DatabaseSync/wiki)
 
 ## Modules

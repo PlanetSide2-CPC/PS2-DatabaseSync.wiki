@@ -1,1 +1,0 @@
-> version - version information for ps2cpcdata

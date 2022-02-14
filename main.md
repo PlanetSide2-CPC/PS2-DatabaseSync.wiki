@@ -1,1 +1,0 @@
-> `__main__` - Core developer interface for ps2cpcdata.

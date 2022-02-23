@@ -6,12 +6,50 @@
 
 ## 使用 Mysql
 
-Mysql 有 **5** 个必要的选项，分别是用户，密码，主机，端口，和数据库名称。
+```json
+{
+  "source": "mysql",
+  "database": {
+    "host": "localhost",
+    "port": 3306,
+    "database": "hydrogen",
+    "user": "root",
+    "password": "123.com"
+  },
+  "service": "wss://push.planetside2.com/streaming?environment=ps2&service-id=s:yinxue",
+  "events": [
+    "Death",
+    "FacilityControl",
+    "MetagameEvent"
+  ],
+  "worlds": ["1", "9", "10", "11", "13", "17", "18", "19", "25", "1000", "1001"],
+  "character": "all"
+}
+```
 
 ## 使用 MongodDB
 
-MongodDB 有 **3** 个必要的选项，和 **2** 个可选选项。
+```json
+{
+  "source": "mongodb",
+  "database": {
+    "url": "mongodb://localhost:27017",
+    "database": "hydrogen"
+  },
+  "service": "wss://push.planetside2.com/streaming?environment=ps2&service-id=s:yinxue",
+  "events": [
+    "Death",
+    "FacilityControl",
+    "MetagameEvent"
+  ],
+  "worlds": ["1", "9", "10", "11", "13", "17", "18", "19", "25", "1000", "1001"],
+  "character": "all"
+}
+```
 
-必要选项为：主机，端口，和数据库。
+对于需要用户名和密码的连接，格式如下：
 
-可选选项为：用户和密码。
+```
+mongodb://[用户名:密码@]连接地址[:端口号]
+```
+
